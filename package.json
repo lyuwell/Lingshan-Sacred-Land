@@ -1,0 +1,27 @@
+{
+  "name": "digital-human-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "live2d-widget-model-haruto": "^1.0.5",
+    "live2d-widget-model-hijiki": "^1.0.5",
+    "live2d-widget-model-nito": "^1.0.5",
+    "live2d-widget-model-tororo": "^1.0.5",
+    "oh-my-live2d": "^0.19.3",
+    "oml2d-models": "^0.7.0",
+    "pixi.js": "^7.4.3",
+    "vue": "^3.4.0",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "md-to-pdf": "^5.2.5",
+    "vite": "^5.0.0"
+  }
+}
