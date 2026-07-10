@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "digital-server-production.up.railway.app" },
+    { "source": "/static/:path*", "destination": "digital-server-production.up.railway.app" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
